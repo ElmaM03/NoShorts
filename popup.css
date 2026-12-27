@@ -94,3 +94,10 @@ p {
     transition: none;
   }
 }
+
+/* Phones open the popup as a full-width sheet */
+@media (pointer: coarse) {
+  body {
+    width: auto;
+  }
+}

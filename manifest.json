@@ -29,12 +29,16 @@
           "none"
         ]
       }
+    },
+    "gecko_android": {
+      "strict_min_version": "128.0"
     }
   },
   "content_scripts": [
     {
       "matches": [
-        "https://www.youtube.com/*"
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
       ],
       "css": [
         "hide.css"
@@ -52,7 +56,8 @@
         "blocked.css"
       ],
       "matches": [
-        "https://www.youtube.com/*"
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
       ]
     }
   ]

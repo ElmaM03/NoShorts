@@ -34,4 +34,5 @@ extension.storage.onChanged.addListener((changes, area) => {
 });
 
 // YouTube changes pages without a full reload, so check after each navigation.
-document.addEventListener("yt-navigate-finish", blockShorts);
+document.addEventListener("yt-navigate-finish", blockShorts); // www.youtube.com
+window.addEventListener("state-navigateend", blockShorts); // m.youtube.com

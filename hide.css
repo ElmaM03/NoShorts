@@ -13,6 +13,13 @@ html:not([data-noshorts-paused]) ytd-video-renderer:has(a[href^="/shorts/"]),
 html:not([data-noshorts-paused]) ytd-guide-entry-renderer:has(a[title="Shorts"]),
 html:not([data-noshorts-paused]) ytd-guide-entry-renderer:has(a[href^="/shorts"]),
 html:not([data-noshorts-paused]) ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
-html:not([data-noshorts-paused]) yt-tab-shape[tab-title="Shorts"] {
+html:not([data-noshorts-paused]) yt-tab-shape[tab-title="Shorts"],
+
+/* Mobile site (m.youtube.com) */
+html:not([data-noshorts-paused]) ytm-pivot-bar-item-renderer:has(.pivot-shorts),
+html:not([data-noshorts-paused]) ytm-reel-shelf-renderer,
+html:not([data-noshorts-paused]) ytm-rich-section-renderer:has(a[href^="/shorts/"]),
+html:not([data-noshorts-paused]) ytm-rich-item-renderer:has(a[href^="/shorts/"]),
+html:not([data-noshorts-paused]) ytm-video-with-context-renderer:has(a[href^="/shorts/"]) {
   display: none !important;
 }
