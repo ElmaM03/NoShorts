@@ -1,0 +1,16 @@
+/* Shelves on home, search and subscriptions */
+ytd-reel-shelf-renderer,
+ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+grid-shelf-view-model:has(a[href^="/shorts/"]),
+
+/* Individual Shorts mixed in with videos */
+ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+ytd-video-renderer:has(a[href^="/shorts/"]),
+
+/* Sidebar buttons and channel tab */
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}
