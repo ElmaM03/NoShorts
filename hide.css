@@ -1,16 +1,18 @@
+/* Every rule is skipped while noShorts is paused from the popup */
+
 /* Shelves on home, search and subscriptions */
-ytd-reel-shelf-renderer,
-ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
-grid-shelf-view-model:has(a[href^="/shorts/"]),
+html:not([data-noshorts-paused]) ytd-reel-shelf-renderer,
+html:not([data-noshorts-paused]) ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html:not([data-noshorts-paused]) grid-shelf-view-model:has(a[href^="/shorts/"]),
 
 /* Individual Shorts mixed in with videos */
-ytd-rich-item-renderer:has(a[href^="/shorts/"]),
-ytd-video-renderer:has(a[href^="/shorts/"]),
+html:not([data-noshorts-paused]) ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html:not([data-noshorts-paused]) ytd-video-renderer:has(a[href^="/shorts/"]),
 
 /* Sidebar buttons and channel tab */
-ytd-guide-entry-renderer:has(a[title="Shorts"]),
-ytd-guide-entry-renderer:has(a[href^="/shorts"]),
-ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
-yt-tab-shape[tab-title="Shorts"] {
+html:not([data-noshorts-paused]) ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html:not([data-noshorts-paused]) ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+html:not([data-noshorts-paused]) ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+html:not([data-noshorts-paused]) yt-tab-shape[tab-title="Shorts"] {
   display: none !important;
 }
